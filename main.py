@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Quantum One-Liner Sprint entry: a quantum computer speaks.
+"""Quantum One-Liner Sprint entry.
 
-The line: Schrodinger catsits for 72 hours, the cat starts owing rent
-in two currencies at once, and the landlord wants an eviction.
+Schrödinger hires a catsitter for 72 hours. The box stays shut, the cat
+starts owing rent in two currencies at once, and the landlord wants to
+evict a tenant who is both here and gone.
 """
 from pathlib import Path
 
@@ -14,6 +15,7 @@ LINE = (
 
 
 def main():
+    assert len(LINE) <= 280, f"entry too long: {len(LINE)} chars"
     out = Path("/output/entry.txt")
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(LINE + "\n", encoding="utf-8")

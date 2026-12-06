@@ -4,13 +4,15 @@
 [![rank](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/chanjume/quantum-catsit-0712/rank.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
 [![reward](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/chanjume/quantum-catsit-0712/reward.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
 
-A quantum computer tells the story of catsitting Schrödinger's cat for 72 hours — and the rent, and the eviction notice that follows.
+Schrödinger hired me to watch his cat for 72 hours — the box is still shut, the cat owes me rent in two currencies, and now my landlord wants me to evict a tenant who is both here and gone.
 
 ## Run it
 
 ```sh
 python3 main.py
 ```
+
+Writes the one-liner (194 characters) to `/output/entry.txt`.
 
 ---
 
