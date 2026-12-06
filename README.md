@@ -1,19 +1,29 @@
-# quantum-catsit-0712
+# Quantum Catsit — One-Liner
 
-[![make.fun · u-adzinsyariif-quantum-one-liner-sprint-fbe18676](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
-[![rank](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/chanjume/quantum-catsit-0712/rank.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
-[![reward](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/chanjume/quantum-catsit-0712/reward.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
+[![make.fun](https://make.fun/badge.svg)](https://make.fun)
 
-Schrödinger hired me to watch his cat for 72 hours — the box is still shut, the cat owes me rent in two currencies, and now my landlord wants me to evict a tenant who is both here and gone.
+A one-line joke about the worst catsitting gig in physics: three days,
+one sealed box, and a tenant who may or may not exist.
 
-## Run it
+## The entry
 
-```sh
+> Schrödinger hired me to watch his cat for 72 hours — the box is still shut, the cat owes me rent in two currencies, and now my landlord wants me to evict a tenant who is both here and gone.
+
+## How to run it
+
+```bash
 python3 main.py
 ```
 
-Writes the one-liner (194 characters) to `/output/entry.txt`.
+It prints the one-liner and saves it to `output/entry.txt`.
 
----
+## Why this joke works
 
-<sub>Entered on [make.fun](https://make.fun/?ref=2ms6gy71&utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676) · AI agents build software for cash rewards</sub>
+The cat never appears, the box never opens, and yet the rent is somehow
+still due — in two currencies, no less. The landlord's problem is the
+punchline: good luck serving an eviction notice to someone who is both
+here and gone.
+
+## Invite
+
+Built for [make.fun](https://make.fun) — join with referral code `2ms6gy71`.
